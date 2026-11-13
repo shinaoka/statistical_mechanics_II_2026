@@ -1,0 +1,81 @@
+---
+title: "第7回の演習問題 (フェルミ気体2: 低温の比熱)"
+---
+
+11月13日 (金) 2限の演習で解く. はじめの45分はチームの中で相談しながら解き, 残りの45分で発表する. 各チームが発表する小問は, 演習のはじめに2問ずつ示す. 発表する人はチームの中で決める (まだ発表していない人を優先する). 担当した小問だけでなく全部の小問を解き, 発表を聞いて答え合わせをすること. レポートは WebClass に提出する. 締切は **11月19日 (木) 23:59**.
+
+ボルツマン定数を $k_\mathrm{B}$, 逆温度を $\beta = 1/(k_\mathrm{B} T)$ とする. 粒子はスピン $1/2$ の電子 (質量 $m$) で, 電子の間に相互作用はない. 1粒子のエネルギーは $\varepsilon_{\boldsymbol{k}} = \hbar^2 |\boldsymbol{k}|^2 / 2m$ である. 状態密度 $D(\varepsilon)$ はスピンの2つの向きを含む単位体積 (2次元では単位面積, 1次元では単位長さ) あたりの量とする. フェルミ分布を $f(\varepsilon) = 1/(e^{\beta(\varepsilon - \mu)} + 1)$, $T = 0$ の化学ポテンシャルを $\varepsilon_\mathrm{F}$, $T_\mathrm{F} = \varepsilon_\mathrm{F} / k_\mathrm{B}$ とする. 次の数値は使ってよい.
+
+$$
+k_\mathrm{B} = 1.381 \times 10^{-23} \ \mathrm{J/K}, \qquad
+1 \ \mathrm{eV} = 1.602 \times 10^{-19} \ \mathrm{J}, \qquad
+R = 8.314 \ \mathrm{J/(mol\,K)}, \qquad
+\int_0^{\infty} \frac{x}{e^x + 1} \, dx = \frac{\pi^2}{12}
+$$
+
+## 問題A: 化学ポテンシャルの温度変化 {.unnumbered}
+
+講義ノートでは, ゾンマーフェルト展開を使って, 粒子数を一定に保ったときの $\mu$ の温度変化
+
+$$
+\mu - \varepsilon_\mathrm{F} = -\frac{\pi^2}{6} (k_\mathrm{B} T)^2 \frac{D'(\varepsilon_\mathrm{F})}{D(\varepsilon_\mathrm{F})}
+$$
+
+を求めた. また, $\mu$ が下がる理由を「$\varepsilon_\mathrm{F}$ より上の方が状態が多いので, $\mu$ を下げないと粒子数が増えてしまう」と言葉で説明した. ここでは, この説明を式にし, 次元による違いと, 展開の精度を調べる. 問題A, B では, 粒子数 $N$ と体積 $V$ を一定に保つ ($n = N/V$ が一定).
+
+1. フェルミ分布について, $\mu$ から $x$ だけ上の状態が埋まっている確率と, $\mu$ から $x$ だけ下の状態が空いている確率が等しいこと, つまり $f(\mu + x) = 1 - f(\mu - x)$ を示せ. これを使って, 単位体積あたりの粒子数が
+   $$
+   n = \int_0^{\mu} D(\varepsilon) \, d\varepsilon + \int_0^{\infty} \left[ D(\mu + x) - D(\mu - x) \right] f(\mu + x) \, dx
+   $$
+   と書けることを示せ. 第2項の $D(\mu + x) f(\mu + x)$ と $D(\mu - x) f(\mu + x)$ は, それぞれ何の数を表すか. ($\mu \gg k_\mathrm{B} T$ なので, $x > \mu$ では $f(\mu + x)$ は無視できる. $x > \mu$ では $D(\mu - x) = 0$ としてよい.) さらに $D(\mu \pm x) \simeq D(\mu) \pm x D'(\mu)$ と近似し, 粒子数一定の条件から, 上の $\mu - \varepsilon_\mathrm{F}$ の式を導け.
+
+2. $d$ 次元の自由な電子の状態密度は $D(\varepsilon) \propto \varepsilon^{d/2 - 1}$ である. $\mu$ を $\varepsilon_\mathrm{F}$ と $k_\mathrm{B} T / \varepsilon_\mathrm{F}$ で表し, $d = 1, 2, 3$ のそれぞれで, 温度を上げると $\mu$ が上がるか, 下がるか, (この近似では) 変わらないかを答えよ. 1次元で $\mu$ が上がる理由を, 1. の「上に入る電子の数」と「下から抜ける電子の数」で説明せよ.
+
+3. 2次元では, 状態密度 $D = m/(\pi\hbar^2)$ が一定なので, 積分が正確にできる. $n = \int_0^{\infty} D f(\varepsilon) \, d\varepsilon$ を計算し, $\varepsilon_\mathrm{F} = n/D$ として
+   $$
+   \mu = k_\mathrm{B} T \ln \left( e^{\varepsilon_\mathrm{F} / k_\mathrm{B} T} - 1 \right)
+   $$
+   を示せ. $T \ll T_\mathrm{F}$ では $\mu - \varepsilon_\mathrm{F} \simeq -k_\mathrm{B} T \, e^{-T_\mathrm{F}/T}$ となることを示し, このずれが $T^2$ や $T^4$ よりも速く $0$ に近づくこと (ゾンマーフェルト展開のどの次数にも現れないこと) を説明せよ. $T = T_\mathrm{F}/10$ での $(\mu - \varepsilon_\mathrm{F})/\varepsilon_\mathrm{F}$ を有効数字2桁で求めよ.
+
+4. 銅の伝導電子は $\varepsilon_\mathrm{F} = 7.0 \ \mathrm{eV}$ である. 3次元の低温の式 (2. の $d = 3$) を使って, 室温 ($300 \ \mathrm{K}$) での $(\varepsilon_\mathrm{F} - \mu)/\varepsilon_\mathrm{F}$ を求めよ. また, これが $1\%$ になる温度を求め, 銅の融点 ($1358 \ \mathrm{K}$) と比べよ. 金属の電子の $\mu$ について何がいえるか.
+
+## 問題B: 電子の比熱 {.unnumbered}
+
+1. 3次元の状態密度を $D(\varepsilon) = C \varepsilon^{1/2}$ ($C$ は定数) とする. 講義ノートのゾンマーフェルト展開で $\phi(\varepsilon) = \varepsilon D(\varepsilon)$ とおいた式に, この $D$ をそのまま入れ, 講義ノートの $\mu = \varepsilon_\mathrm{F} [1 - \frac{\pi^2}{12} (k_\mathrm{B} T / \varepsilon_\mathrm{F})^2]$ を代入して, $T^2$ の程度まで
+   $$
+   E = \frac{3}{5} N \varepsilon_\mathrm{F} \left[ 1 + \frac{5\pi^2}{12} \left( \frac{T}{T_\mathrm{F}} \right)^2 \right]
+   $$
+   を示せ. これから $C_V = \frac{\pi^2}{2} N k_\mathrm{B} \, T / T_\mathrm{F}$ を確かめよ. また, $\mu$ の温度変化を無視して $\mu = \varepsilon_\mathrm{F}$ のまま計算すると, $C_V$ は正しい値の何倍になるか.
+
+2. 講義ノートの $C_V = \frac{\pi^2}{3} V D(\varepsilon_\mathrm{F}) \, k_\mathrm{B}^2 T$ は, $\varepsilon_\mathrm{F}$ の近くで状態密度がなめらかであれば (ゾンマーフェルト展開が使えれば), 状態密度の形によらずに成り立つ. $d$ 次元 ($D \propto \varepsilon^{d/2 - 1}$, $V$ は $d$ 次元の体積) で $D(\varepsilon_\mathrm{F})$ を $n$ と $\varepsilon_\mathrm{F}$ で表し, $C_V = \frac{\pi^2 d}{6} N k_\mathrm{B} \, T / T_\mathrm{F}$ を示せ. さらに, エントロピー $S(T) = \int_0^T \frac{C_V(T')}{T'} \, dT'$ を求め, 低温では $S = C_V$ となることを示せ. $S$ と $C_V$ が $T/T_\mathrm{F}$ に比例することを, 講義ノートの「見積もり」(励起される電子の数) と結びつけて説明せよ.
+
+3. 下の表は, 銅の低温での比熱 (1 mol あたり) である. 実験値をもとに作った模擬データである. 低温の金属の比熱は $C = \gamma T + A T^3$ と書ける ($\gamma T$ が電子, $A T^3$ が格子振動). $C/T$ を $T^2$ に対してグラフにし, 直線の切片と傾きから $\gamma$ と $A$ を求めよ (単位も書くこと).
+
+   | $T$ (K) | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 | 3.5 | 4.0 |
+   |---|---|---|---|---|---|---|---|
+   | $C$ (mJ/(mol K)) | 0.744 | 1.21 | 1.78 | 2.47 | 3.40 | 4.50 | 5.84 |
+
+4. 3. の結果を使って, 次に答えよ.
+   - 銅では原子1個あたり伝導電子が1個ある. 自由電子の式から, 1 mol あたり $\gamma_\mathrm{free} = \frac{\pi^2}{2} R / T_\mathrm{F}$ を, 問題A 4. の $\varepsilon_\mathrm{F}$ を使って計算し, 3. の $\gamma$ と比べよ. $D(\varepsilon_\mathrm{F})$ は電子の質量 $m$ に比例する. 比 $\gamma / \gamma_\mathrm{free}$ を「結晶の中の電子の実効的な質量 $m^*$ と $m$ の比」と解釈すると, $m^*/m$ はいくらか.
+   - 電子の比熱と格子振動の比熱が等しくなる温度を求めよ. それより低い温度と高い温度では, それぞれどちらが大きいか.
+   - 格子振動の係数は, デバイ模型で $A = \frac{12\pi^4}{5} \frac{R}{\Theta_\mathrm{D}^3}$ である ($\Theta_\mathrm{D}$ はデバイ温度). $\Theta_\mathrm{D}$ を求めよ.
+
+## 問題C: 発展問題 (任意, 加点対象) {.unnumbered}
+
+*この問題は任意である. 解いてレポートに含めた人は, 演習の成績に加点する. 当日の発表には当てず, 翌週の小テストにも出さない.*
+
+3次元の電子の気体で, 密度 $n$ を一定にして温度を上げていくと, $\mu$ は低温の $\varepsilon_\mathrm{F}$ から, 高温の古典理想気体の値 (負) へと移る. $\mu = 0$ になる温度を, 低温側と高温側の両方から見積もる. 熱的ド・ブロイ波長を $\lambda = h/\sqrt{2\pi m k_\mathrm{B} T}$ ($h = 2\pi\hbar$), $z = e^{\beta\mu}$, $t = T/T_\mathrm{F}$ とする.
+
+1. $\varepsilon_\mathrm{F} = \frac{\hbar^2}{2m} (3\pi^2 n)^{2/3}$ を使って,
+   $$
+   \frac{n \lambda^3}{2} = \frac{4}{3\sqrt{\pi}} \, t^{-3/2}
+   $$
+   を示せ. 古典極限では, スピンの2つの向きを含めて $\mu = k_\mathrm{B} T \ln (n\lambda^3/2)$ である. $\mu/\varepsilon_\mathrm{F}$ を $t$ の関数として表せ.
+
+2. 第4回の演習問題 C で求めたように, スピンのないフェルミ粒子では $n \lambda^3 = z - z^2/2^{3/2} + \cdots$ であった. スピン $1/2$ の電子では左辺が $n\lambda^3/2$ になる. この式を $\ln z$ について解き, $y = n\lambda^3/2$ の1次の補正まで
+   $$
+   \frac{\mu}{k_\mathrm{B} T} = \ln y + \frac{y}{2^{3/2}}
+   $$
+   となることを示せ.
+
+3. 横軸を $t$ ($0 \le t \le 1.5$) として, 低温の式 $\mu/\varepsilon_\mathrm{F} = 1 - \frac{\pi^2}{12} t^2$ と, 2. の高温の式を1つのグラフにかけ (高温の式は $t \to 0$ で発散するので, $t \gtrsim 0.25$ の範囲だけかけばよい). それぞれの式で $\mu = 0$ となる $t$ を求めよ (高温の式は $\ln y + y/2^{3/2} = 0$ を数値的に解く). 2つの見積もりは, およそどの温度で $\mu$ の符号が変わることを示しているか. (プログラムを書ける人は, $n\lambda^3/2 = \frac{2}{\sqrt{\pi}} \int_0^{\infty} \frac{x^{1/2}}{z^{-1} e^x + 1} dx$ を数値的に解いて正確な $\mu$ を求め, 2つの近似と比べてみよ.)

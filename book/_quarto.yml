@@ -18,6 +18,7 @@ project:
     - fermi-gas-ground-state.qmd
     - week06-exercises.qmd
     - fermi-gas-heat-capacity.qmd
+    - week07-exercises.qmd
     - fermi-gas-pauli.qmd
     - phase-transitions.qmd
     - ising-mean-field.qmd
@@ -44,6 +45,7 @@ book:
     - fermi-gas-ground-state.qmd
     - week06-exercises.qmd
     - fermi-gas-heat-capacity.qmd
+    - week07-exercises.qmd
     - fermi-gas-pauli.qmd
     - phase-transitions.qmd
     - ising-mean-field.qmd
