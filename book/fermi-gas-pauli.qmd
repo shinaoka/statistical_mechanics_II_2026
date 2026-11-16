@@ -2,7 +2,12 @@
 title: "フェルミ気体3: パウリ常磁性"
 ---
 
-<!-- 予習動画は未作成. 作ったら grand-canonical.qmd と同じ形で埋め込む. -->
+```{=html}
+<video controls preload="metadata" playsinline style="width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000;">
+  <source src="videos/week08.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="ja" label="日本語" src="videos/week08.vtt">
+</video>
+```
 
 電子はスピンに伴う磁気モーメントを持つので, 磁場をかけると磁化が生じる. この章では, 金属の電子の磁化率を求める. 古典的な磁気モーメントの集まりとはまったく違う温度変化になることがわかる. 前の章の比熱と同じく, 応答するのはフェルミ面の近くの電子だけである.
 
