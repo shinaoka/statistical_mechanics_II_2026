@@ -1,0 +1,78 @@
+---
+title: "第8回の演習問題 (フェルミ気体3: パウリ常磁性)"
+---
+
+11月20日 (金) 2限の演習で解く. はじめの45分はチームの中で相談しながら解き, 残りの45分で発表する. 各チームが発表する小問は, 演習のはじめに2問ずつ示す. 発表する人はチームの中で決める (まだ発表していない人を優先する). 担当した小問だけでなく全部の小問を解き, 発表を聞いて答え合わせをすること. レポートは WebClass に提出する. 締切は **12月3日 (木) 23:59** (11月27日は休みなので2週間後).
+
+ボルツマン定数を $k_\mathrm{B}$, 逆温度を $\beta = 1/(k_\mathrm{B} T)$ とする. 粒子はスピン $1/2$ の電子 (質量 $m$) で, 電子の間に相互作用はない (問題C を除く). 電子の軌道運動が磁場から受ける効果は考えず, スピンの効果だけを考える. 講義ノートと同じく, 磁気モーメントの向きを $s = \pm 1$ で表し, 1粒子状態 $(\boldsymbol{k}, s)$ のエネルギーを $\varepsilon_{\boldsymbol{k}} - s \mu_\mathrm{B} B$, $\varepsilon_{\boldsymbol{k}} = \hbar^2 |\boldsymbol{k}|^2 / 2m$ とする. 磁化は $M = \mu_\mathrm{B} (N_+ - N_-)$, 磁化率は $\chi = M/B$ ($B \to 0$) である. 状態密度 $D(\varepsilon)$ はスピンの2つの向きを含む単位体積 (2次元では単位面積) あたりの量とする. フェルミ分布を $f(\varepsilon) = 1/(e^{\beta(\varepsilon - \mu)} + 1)$, $B = 0$, $T = 0$ の化学ポテンシャルを $\varepsilon_\mathrm{F}$, $T_\mathrm{F} = \varepsilon_\mathrm{F} / k_\mathrm{B}$ とする. 粒子数 $N$ と体積 $V$ は一定に保つ ($n = N/V$). 次の数値は使ってよい.
+
+$$
+\mu_\mathrm{B} = 9.27 \times 10^{-24} \ \mathrm{J/T}, \qquad
+\mu_0 = 4\pi \times 10^{-7} \ \mathrm{T\,m/A},
+$$
+
+$$
+k_\mathrm{B} = 1.381 \times 10^{-23} \ \mathrm{J/K}, \qquad
+1 \ \mathrm{eV} = 1.602 \times 10^{-19} \ \mathrm{J}
+$$
+
+## 問題A: 絶対零度のパウリ常磁性 {.unnumbered}
+
+講義ノートでは, 状態密度のずれの図から, フェルミ面の近くの電子の数を数えて $\chi_\mathrm{P} = V \mu_\mathrm{B}^2 D(\varepsilon_\mathrm{F})$ を求めた. ここでは, 3次元の自由な電子 ($D(\varepsilon) = C \varepsilon^{1/2}$, $C$ は定数) について, 磁場が強い場合も含めて $T = 0$ で正確に計算し, 磁化をエネルギーのつり合いとして理解する.
+
+1. $T = 0$ では, 向き $s$ の電子は, エネルギー $\varepsilon_{\boldsymbol{k}} - s\mu_\mathrm{B} B$ が共通の $\mu$ 以下の状態をすべて占める.
+   $$
+   N_s = \frac{V}{3} C \, (\mu + s \mu_\mathrm{B} B)^{3/2}
+   $$
+   を示せ ($\mu > \mu_\mathrm{B} B$ とする). 粒子数一定の条件 $N_+ + N_- = N$ から, $\mu$ が $B$ の1次では変わらないこと ($\mu = \varepsilon_\mathrm{F} + O(B^2)$) を示し, その理由を述べよ. さらに $M$ を $B$ の1次まで求め, $\chi_\mathrm{P} = V \mu_\mathrm{B}^2 D(\varepsilon_\mathrm{F}) = \frac{3}{2} N \mu_\mathrm{B}^2 / \varepsilon_\mathrm{F}$ となることを確かめよ.
+
+2. 磁場を強くしていくと, やがて $N_- = 0$ となり, すべての電子の磁気モーメントが磁場の向きにそろう. そうなる磁場 $B_\mathrm{s}$ が $\mu_\mathrm{B} B_\mathrm{s} = 2^{-1/3} \varepsilon_\mathrm{F}$ で与えられることを示せ. ナトリウム ($\varepsilon_\mathrm{F} = 3.2 \ \mathrm{eV}$) の $B_\mathrm{s}$ を求め, 実験室で作れる磁場 (数十 T まで) と比べよ. また, $B = 10 \ \mathrm{T}$ でのナトリウムの $(N_+ - N_-)/N$ を求めよ. 実験で磁化が $B$ に比例するとしてよい理由を述べよ.
+
+3. 磁化をエネルギーの損得で考える. 向きをそろえた割合を $p$ とし, $N_\pm = \frac{N}{2} (1 \pm p)$ とおく. $T = 0$ で, 向き $s$ の $N_s$ 個の電子が下から詰まったときの運動エネルギーは, 片方の向きだけのフェルミ気体として $\frac{3}{5} N_s \varepsilon_\mathrm{F} (2N_s/N)^{2/3}$ である (なぜか説明せよ). 全エネルギーが
+   $$
+   E(p) = \frac{3}{10} N \varepsilon_\mathrm{F} \left[ (1 + p)^{5/3} + (1 - p)^{5/3} \right] - N \mu_\mathrm{B} B \, p
+   $$
+   となることを示し, $p \ll 1$ で $p^2$ まで展開せよ. $E(p)$ を最小にする $p$ から $\chi_\mathrm{P}$ を求め, 1. と一致することを確かめよ. 向きをそろえると運動エネルギーが増えるのはなぜか. 古典的な磁気モーメント (キュリーの法則) では, 向きをそろえることを妨げていたのは何だったか.
+
+4. ナトリウム ($n = 2.65 \times 10^{28} \ \mathrm{m^{-3}}$, $\varepsilon_\mathrm{F} = 3.2 \ \mathrm{eV}$) について, SI 単位の (無次元の) 磁化率 $\mu_0 \chi_\mathrm{P} / V$ を求めよ. 伝導電子がキュリーの法則 $\chi_\mathrm{C} = N \mu_\mathrm{B}^2 / k_\mathrm{B} T$ に従ったとした場合の室温 ($300 \ \mathrm{K}$) の値と比べ, 比 $\chi_\mathrm{P} / \chi_\mathrm{C}$ が $\frac{3}{2} T/T_\mathrm{F}$ になっていることを数値で確かめよ.
+
+## 問題B: 有限温度の磁化率 {.unnumbered}
+
+1. 向き $s$ の電子の数 $N_s = \frac{V}{2} \int_0^{\infty} D(\varepsilon) f(\varepsilon - s\mu_\mathrm{B} B) \, d\varepsilon$ を $B$ について1次まで展開し, 講義ノートの
+   $$
+   \chi = V \mu_\mathrm{B}^2 \int_0^{\infty} D(\varepsilon) \left( -\frac{\partial f}{\partial \varepsilon} \right) d\varepsilon
+   $$
+   を導け. $N_+ + N_-$ に $B$ の1次の項が現れないことも確かめよ. 古典極限 ($f \ll 1$) でキュリーの法則 $\chi = N\mu_\mathrm{B}^2 / k_\mathrm{B} T$ になることを示し, 電子がフェルミ粒子であるにもかかわらず, 互いに独立な磁気モーメントと同じ結果になる理由を述べよ.
+
+2. 2次元の自由な電子 (面積 $V$, $D = m/(\pi\hbar^2)$ は定数) では, 1. の積分が正確にできる. 第7回の演習問題 A 3. の $\mu = k_\mathrm{B} T \ln (e^{T_\mathrm{F}/T} - 1)$ を使って, どの温度でも
+   $$
+   \chi = \frac{N \mu_\mathrm{B}^2}{\varepsilon_\mathrm{F}} \left( 1 - e^{-T_\mathrm{F}/T} \right)
+   $$
+   となることを示せ. $T \ll T_\mathrm{F}$ と $T \gg T_\mathrm{F}$ の極限を求め, それぞれパウリ常磁性とキュリーの法則になっていることを確かめよ. 横軸を $T/T_\mathrm{F}$ ($0 \le T/T_\mathrm{F} \le 3$), 縦軸を $\chi / (N\mu_\mathrm{B}^2/\varepsilon_\mathrm{F})$ として, $\chi$ とキュリーの法則を1つのグラフにかけ.
+
+3. 3次元の低温での補正を求める. 1. の積分を部分積分して $\int_0^{\infty} D'(\varepsilon) f(\varepsilon) \, d\varepsilon$ の形にし (境界の項に注意), ゾンマーフェルト展開
+   $\int_0^{\infty} \phi(\varepsilon) f(\varepsilon) \, d\varepsilon \simeq \int_0^{\mu} \phi \, d\varepsilon + \frac{\pi^2}{6} (k_\mathrm{B} T)^2 \phi'(\mu)$
+   を使え. 第7回の $\mu = \varepsilon_\mathrm{F} [1 - \frac{\pi^2}{12} (k_\mathrm{B} T/\varepsilon_\mathrm{F})^2]$ も入れて, $T^2$ の程度まで
+   $$
+   \chi = \chi_\mathrm{P} \left[ 1 - \frac{\pi^2}{12} \left( \frac{T}{T_\mathrm{F}} \right)^2 \right]
+   $$
+   を示せ. 室温のナトリウムでこの補正はどの程度か. 2次元では, $e^{-T_\mathrm{F}/T}$ の補正はあっても $T^2$ の補正がない. その理由を, 状態密度の形から説明せよ.
+
+4. 低温の電子の比熱は $C_V = \gamma T$, $\gamma = \frac{\pi^2}{3} V D(\varepsilon_\mathrm{F}) k_\mathrm{B}^2$ であった. 比 $\chi_\mathrm{P} / \gamma$ を求め, 状態密度にも, 次元にも, 金属の種類にもよらない定数になることを示せ. 比熱と磁化率が同じ量 $D(\varepsilon_\mathrm{F})$ で決まる理由を, 「応答する電子」の数で説明せよ. (実際の金属で比 $\frac{\pi^2 k_\mathrm{B}^2}{3 \mu_\mathrm{B}^2} \frac{\chi}{\gamma}$ (ウィルソン比) を測ると, 1 からずれることがある. このずれは, 電子の間の相互作用の強さの目安になる.)
+
+## 問題C: 発展問題 (任意, 加点対象) {.unnumbered}
+
+*この問題は任意である. 解いてレポートに含めた人は, 演習の成績に加点する. 当日の発表には当てず, 翌週の小テストにも出さない.*
+
+電子の間に相互作用があると, 磁場がなくても磁気モーメントがそろうことがある (強磁性). その最も簡単な模型を考える. 向きの違う電子どうしが近くにいると, 反発のエネルギーが加わるとし, そのエネルギーを (平均場近似で) $E_\mathrm{int} = U N_+ N_- / V$ ($U > 0$ は定数) とする. $T = 0$, 3次元とする.
+
+1. 問題A 3. の $E(p)$ に $E_\mathrm{int}$ を加え, $p$ の4次まで展開して
+   $$
+   E(p) = E(0) + \frac{1}{3} N \varepsilon_\mathrm{F} (1 - I) \, p^2 + \frac{1}{81} N \varepsilon_\mathrm{F} \, p^4 - N\mu_\mathrm{B} B \, p, \qquad
+   I = \frac{1}{2} U D(\varepsilon_\mathrm{F})
+   $$
+   を示せ. 向きの同じ電子どうしには $E_\mathrm{int}$ が働かないので, そろえると相互作用のエネルギーが下がる. このことを $E_\mathrm{int}$ の $p$ 依存性から確かめよ.
+
+2. $I < 1$ のとき, 磁化率が $\chi = \chi_\mathrm{P} / (1 - I)$ となることを示せ. 相互作用によってパウリ常磁性が大きくなる (問題B 4. のウィルソン比が1より大きくなる).
+
+3. $I > 1$ では, $B = 0$ でも $p = 0$ がエネルギー最小でなくなる. $E(p)$ のグラフの形を $I < 1$, $I > 1$ のそれぞれでかき, $B = 0$ で $E$ を最小にする $p$ を求めよ ($p^2 = \frac{27}{2}(I - 1)$ となる). 4次までの展開が使えるのは $p \ll 1$, つまり $I$ が1よりごくわずかに大きい場合だけである. 例えば $I = 1.1$ で $p$ を計算すると何がおかしいか. 磁場がないのに $p \neq 0$ となり, $p$ と $-p$ の2つの状態のどちらかが選ばれることを, 次回からの「自発的対称性の破れ」の予告として説明せよ. ($I > 1$ をストーナーの条件という. 鉄やニッケルの強磁性は, おおまかにはこの描像で理解される.)

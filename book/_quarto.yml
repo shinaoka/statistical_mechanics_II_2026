@@ -20,6 +20,7 @@ project:
     - fermi-gas-heat-capacity.qmd
     - week07-exercises.qmd
     - fermi-gas-pauli.qmd
+    - week08-exercises.qmd
     - phase-transitions.qmd
     - ising-mean-field.qmd
     - landau-second-order.qmd
@@ -47,6 +48,7 @@ book:
     - fermi-gas-heat-capacity.qmd
     - week07-exercises.qmd
     - fermi-gas-pauli.qmd
+    - week08-exercises.qmd
     - phase-transitions.qmd
     - ising-mean-field.qmd
     - landau-second-order.qmd

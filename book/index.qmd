@@ -88,7 +88,7 @@ aliases:
 | 10/30 | [ボーズ・アインシュタイン凝縮](bose-einstein-condensation.qmd) | フェルミ分布とボーズ分布 ([問題](solutions/test-2026-10-30.pdf), [解答](solutions/test-2026-10-30-solutions.pdf)) | ボーズ・アインシュタイン凝縮 | [ボーズ・アインシュタイン凝縮](week05-exercises.qmd) ([解答](solutions/week05-exercises-solutions.pdf)) | 11/5 (木) |
 | 11/6 | [フェルミ気体1](fermi-gas-ground-state.qmd) | ボーズ・アインシュタイン凝縮 ([問題](solutions/test-2026-11-06.pdf), [解答](solutions/test-2026-11-06-solutions.pdf)) | フェルミ気体1 | [フェルミ気体1](week06-exercises.qmd) ([解答](solutions/week06-exercises-solutions.pdf)) | 11/12 (木) |
 | 11/13 | [フェルミ気体2](fermi-gas-heat-capacity.qmd) | フェルミ気体1 ([問題](solutions/test-2026-11-13.pdf), [解答](solutions/test-2026-11-13-solutions.pdf)) | フェルミ気体2 | [フェルミ気体2](week07-exercises.qmd) | 11/19 (木) |
-| 11/20 | [フェルミ気体3](fermi-gas-pauli.qmd) | フェルミ気体2 | フェルミ気体3 | フェルミ気体3 | **12/3 (木)** |
+| 11/20 | [フェルミ気体3](fermi-gas-pauli.qmd) | フェルミ気体2 | フェルミ気体3 | [フェルミ気体3](week08-exercises.qmd) | **12/3 (木)** |
 | 11/27 | 休み (むつめ祭の準備) | | | | |
 | 12/4 | 相転移と自発的対称性の破れ | フェルミ気体3 | 相転移と自発的対称性の破れ | 相転移と磁性体 | 12/10 (木) |
 | 12/11 | イジングモデルと平均場近似 | 相転移と自発的対称性の破れ | イジングモデルと平均場近似 | 平均場近似 | 12/17 (木) |
