@@ -2,7 +2,12 @@
 title: "相転移と自発的対称性の破れ"
 ---
 
-<!-- 予習動画は未作成. 作ったら grand-canonical.qmd と同じ形で埋め込む. -->
+```{=html}
+<video controls preload="metadata" playsinline style="width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000;">
+  <source src="videos/week09.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="ja" label="日本語" src="videos/week09.vtt">
+</video>
+```
 
 前半の6回では, 相互作用のない粒子の集まりを扱った. 講義の後半では, 構成要素の間に相互作用がある系を扱う. 相互作用があると, 温度を下げたときに系の状態ががらりと変わる **相転移** が起こりうる. この章では, 相転移と自発的対称性の破れの考え方を, 計算なしに紹介する. 最後に, 次の章から扱う磁性体について, 磁気モーメントをそろえる相互作用が何かを見ておく.
 
