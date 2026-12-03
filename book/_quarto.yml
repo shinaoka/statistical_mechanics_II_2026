@@ -22,6 +22,7 @@ project:
     - fermi-gas-pauli.qmd
     - week08-exercises.qmd
     - phase-transitions.qmd
+    - week09-exercises.qmd
     - ising-mean-field.qmd
     - landau-second-order.qmd
     - landau-first-order.qmd
@@ -50,6 +51,7 @@ book:
     - fermi-gas-pauli.qmd
     - week08-exercises.qmd
     - phase-transitions.qmd
+    - week09-exercises.qmd
     - ising-mean-field.qmd
     - landau-second-order.qmd
     - landau-first-order.qmd
