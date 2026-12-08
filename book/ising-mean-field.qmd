@@ -2,7 +2,12 @@
 title: "イジングモデルと平均場近似"
 ---
 
-<!-- 予習動画は未作成. 作ったら grand-canonical.qmd と同じ形で埋め込む. -->
+```{=html}
+<video controls preload="metadata" playsinline style="width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000;">
+  <source src="videos/week10.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="ja" label="日本語" src="videos/week10.vtt">
+</video>
+```
 
 前の章では, 相転移と自発的対称性の破れの考え方を紹介した. この章では, 自発的対称性の破れを伴う相転移の典型例として, 磁性体の最も簡単な模型であるイジングモデルを導入する. イジングモデルの分配関数は厳密には計算できないので, **平均場近似** で解く. 相互作用のない系で成り立たなかった「磁場がなくても磁化が生じる」ことが, 低温で起こることがわかる. 後半では, 自由エネルギーを磁化の関数として書き, 相転移を「自由エネルギーの最小点の移り変わり」として見直す.
 
