@@ -24,6 +24,7 @@ project:
     - phase-transitions.qmd
     - week09-exercises.qmd
     - ising-mean-field.qmd
+    - week10-exercises.qmd
     - landau-second-order.qmd
     - landau-first-order.qmd
     - ising-exact-1d.qmd
@@ -53,6 +54,7 @@ book:
     - phase-transitions.qmd
     - week09-exercises.qmd
     - ising-mean-field.qmd
+    - week10-exercises.qmd
     - landau-second-order.qmd
     - landau-first-order.qmd
     - ising-exact-1d.qmd
