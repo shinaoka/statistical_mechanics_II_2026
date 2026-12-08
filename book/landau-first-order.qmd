@@ -2,7 +2,12 @@
 title: "ランダウ理論2: 1次転移"
 ---
 
-<!-- 予習動画は未作成. 作ったら grand-canonical.qmd と同じ形で埋め込む. -->
+```{=html}
+<video controls preload="metadata" playsinline style="width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000;">
+  <source src="videos/week12.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="ja" label="日本語" src="videos/week12.vtt">
+</video>
+```
 
 前の章では, ランダウの自由エネルギー $F = F_0 + a (T - T_\mathrm{c}) m^2 + b m^4$ で $b > 0$ とし, 2次転移を導いた. この章では $m^4$ の係数が負の場合を考える. すると, 秩序変数が転移温度で跳ぶ1次転移が起こる. 1次転移に特有の潜熱, 過冷却, 履歴 (ヒステリシス) が, 自由エネルギーの形から理解できることを見る.
 

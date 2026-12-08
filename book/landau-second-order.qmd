@@ -2,7 +2,12 @@
 title: "ランダウ理論1: 2次転移"
 ---
 
-<!-- 予習動画は未作成. 作ったら grand-canonical.qmd と同じ形で埋め込む. -->
+```{=html}
+<video controls preload="metadata" playsinline style="width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000;">
+  <source src="videos/week11.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="ja" label="日本語" src="videos/week11.vtt">
+</video>
+```
 
 前の章では, イジングモデルの平均場近似の自由エネルギー $F(m)$ を磁化 $m$ で展開すると, $m^2$ の係数が $T_\mathrm{c}$ で符号を変えることを見た. ランダウは, この形が特定の模型によらず, 対称性だけから決まると考えた. この章では, 秩序変数の展開から出発して, 2次転移の性質を一般的に導く. これを **ランダウ理論** という.
 

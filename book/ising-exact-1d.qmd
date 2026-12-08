@@ -2,7 +2,12 @@
 title: "イジングモデルの厳密解: 1次元と転送行列"
 ---
 
-<!-- 予習動画は未作成. 作ったら grand-canonical.qmd と同じ形で埋め込む. -->
+```{=html}
+<video controls preload="metadata" playsinline style="width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000;">
+  <source src="videos/week13.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="ja" label="日本語" src="videos/week13.vtt">
+</video>
+```
 
 平均場近似とランダウ理論は, 揺らぎを無視した近似だった. この章では, 1次元のイジングモデルを近似なしに解く. 平均場近似は $T_\mathrm{c} = 2 J / k_\mathrm{B}$ で相転移が起こると予言するが, 厳密解では有限温度で相転移は起こらない. その理由を, 磁壁のエネルギーとエントロピーの競合から理解する. 後半では, 磁場があるときにも使える **転送行列** の方法を導入する.
 
