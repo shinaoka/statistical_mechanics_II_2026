@@ -23,6 +23,7 @@ project:
     - week08-exercises.qmd
     - phase-transitions.qmd
     - week09-exercises.qmd
+    - week10-quiz-review.qmd
     - ising-mean-field.qmd
     - week10-exercises.qmd
     - landau-second-order.qmd
@@ -53,6 +54,7 @@ book:
     - week08-exercises.qmd
     - phase-transitions.qmd
     - week09-exercises.qmd
+    - week10-quiz-review.qmd
     - ising-mean-field.qmd
     - week10-exercises.qmd
     - landau-second-order.qmd
