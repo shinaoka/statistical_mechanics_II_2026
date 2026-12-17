@@ -31,6 +31,7 @@ project:
     - landau-first-order.qmd
     - week12-exercises.qmd
     - ising-exact-1d.qmd
+    - week13-exercises.qmd
 
 lang: ja
 
@@ -64,6 +65,7 @@ book:
     - landau-first-order.qmd
     - week12-exercises.qmd
     - ising-exact-1d.qmd
+    - week13-exercises.qmd
 
 format:
   html:
