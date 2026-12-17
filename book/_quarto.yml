@@ -27,6 +27,7 @@ project:
     - ising-mean-field.qmd
     - week10-exercises.qmd
     - landau-second-order.qmd
+    - week11-exercises.qmd
     - landau-first-order.qmd
     - ising-exact-1d.qmd
 
@@ -58,6 +59,7 @@ book:
     - ising-mean-field.qmd
     - week10-exercises.qmd
     - landau-second-order.qmd
+    - week11-exercises.qmd
     - landau-first-order.qmd
     - ising-exact-1d.qmd
 
