@@ -23,7 +23,7 @@ $$
 
 ## 問題A: ランダウ理論の基本 {.unnumbered}
 
-1. **自発磁化と比熱の跳び.** $h = 0$ とする. $F$ を最小にする $m_0$ を $T > T_\mathrm{c}$, $T < T_\mathrm{c}$ のそれぞれで求めよ. エントロピー $S = -\partial F/\partial T$ が $T_\mathrm{c}$ で連続であること (潜熱がないこと) と, 比熱 $C = T \partial S / \partial T$ が $\Delta C = a^2 T_\mathrm{c}/(2b)$ だけ跳ぶことを示せ. 平均場近似の $a$, $b$ を入れて, 1 mol あたりの $\Delta C$ を求め, 格子振動の比熱 $3R$ (デュロン・プティの法則) と比べよ.
+1. **自発磁化と比熱の跳び.** $h = 0$ とする. $F$ を最小にする $m_0$ を $T > T_\mathrm{c}$, $T < T_\mathrm{c}$ のそれぞれで求めよ. エントロピー $S = -\partial F/\partial T$ が $T_\mathrm{c}$ で連続であること (潜熱がないこと) と, 比熱 $C = T \partial S / \partial T$ が $\Delta C = a^2 T_\mathrm{c}/(2b)$ だけ跳ぶことを示せ. 平均場近似の $a$, $b$ を入れて, 1 mol あたりの $\Delta C$ を求めよ. 実際に比熱を測ると, 格子振動の比熱 (高温でおよそ $3R$, デュロン・プティの法則) も一緒に測れる. これと比べて, 比熱の跳びが測定で見分けられる大きさかどうかを述べよ.
 
 2. **磁化率と臨界指数.** $h \to 0$ での磁化率 $\chi = (N \mu_\mathrm{B})^2 \partial m / \partial h$ を, $T > T_\mathrm{c}$ と $T < T_\mathrm{c}$ のそれぞれで求めよ (低温側では $m = m_0 + \delta m$ とおく). $T = T_\mathrm{c}$ での $m$ を $h$ で表せ. 以上から臨界指数 $\beta$ ($m_0 \propto (T_\mathrm{c} - T)^\beta$), $\gamma$ ($\chi \propto |T - T_\mathrm{c}|^{-\gamma}$), $\delta$ ($m \propto h^{1/\delta}$) を読み取り, これらが $a$, $b$ によらないことを確かめよ.
 
